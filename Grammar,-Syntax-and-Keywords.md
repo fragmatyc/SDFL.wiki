@@ -15,3 +15,6 @@ SDFL has a set of reserved keywords, a specific syntax and grammar. The point of
 **Purpose**: This class holds the operators and separators of the language, like brackets or binary comparison operator.
 
 **Usage**: See <code>SDFLKeywords</code>. The same usage is applied. Only created to improve readability and respect SRP.
+
+
+[Back to Architecture](https://github.com/fragmatyc/SDFL/wiki/Project-Code-SDFL---Architecture)
