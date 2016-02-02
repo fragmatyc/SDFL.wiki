@@ -1,5 +1,6 @@
-#Project Code SDFL
-## High-Level Architecture
+#Project Code SDFL - Architecture
+This page is intended to document the architecture of the SDF language.
+
 ### Source code parsing
 * Grammar, Keyword and Syntax
 * The source code interpreter
