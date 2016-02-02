@@ -1,4 +1,3 @@
-# Grammar, Syntax and Keywords
 SDFL has a set of reserved keywords, a specific syntax and grammar. The point of this project is to have something less verbose that pure SQL, and also something standardized (data types, syntax, etc.)
 
 ### com.sdfl.code.SDFLGammar
