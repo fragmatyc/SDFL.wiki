@@ -1,7 +1,7 @@
 This page is intended to document the architecture of the SDF language.
 
 ### Source code parsing
-* Grammar, Keyword and Syntax
+* [Grammar, Syntax and Keywords](https://github.com/fragmatyc/SDFL/wiki/Grammar,-Syntax-and-Keywords)
 * The source code interpreter
 * The code splitters
 * Statement parser
