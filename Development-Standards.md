@@ -24,5 +24,5 @@ This page contains the development standards of the SDFL project.
 * All classes must have the comments header (License)
 * Avoid all comments (Javadoc or in the code). The priority is readability. Small functions, meaningful names and tests should document the code.
 
-
+[Back to Home](https://github.com/fragmatyc/SDFL/wiki)
 
