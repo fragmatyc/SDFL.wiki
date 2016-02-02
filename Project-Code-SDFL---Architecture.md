@@ -1,4 +1,3 @@
-#Project Code SDFL - Architecture
 This page is intended to document the architecture of the SDF language.
 
 ### Source code parsing
