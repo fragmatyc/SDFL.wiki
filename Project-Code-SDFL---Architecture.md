@@ -4,7 +4,7 @@ This page is intended to document the architecture of the SDF language.
 * [Grammar, Syntax and Keywords](https://github.com/fragmatyc/SDFL/wiki/Grammar,-Syntax-and-Keywords)
 * [The source code interpreter](https://github.com/fragmatyc/SDFL/wiki/The-source-code-interpreter)
 * [The code splitters](https://github.com/fragmatyc/SDFL/wiki/The-code-splitters)
-* Statement parser
+* [The statement parser](https://github.com/fragmatyc/SDFL/wiki/The-statement-parser)
 * Statement Tokenizer
 * Statements
 * Statement builders
