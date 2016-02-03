@@ -3,3 +3,5 @@ The statement parser is a kind of factory pattern. It takes a single SDFL statem
 ### com.sdfl.statements.parser.StatementParser
 Tokenizes the statement source code. Based on the first keyword, the remaining tokens of the source code is transferred to the appropriated instance of the <code>StatementBuilder</code> and the build of the <code>Statement</code> instance is triggered.
 
+[Back to Architecture](https://github.com/fragmatyc/SDFL/wiki/Project-Code-SDFL---Architecture)
+
